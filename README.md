@@ -23,6 +23,12 @@ We publish practical developer utilities, visual Three.js labs, and maintainer-f
 | [**electrical-load-calc**](https://github.com/codeaustral-oss/electrical-load-calc) | Live Web App + JS Engine | [Open Calculator](https://codeaustral-oss.github.io/electrical-load-calc/) — IEC 60364 / ABNT NBR 5410 (`mm²`) & NEC (`AWG`) wire gauge, voltage drop & breaker sizing (EN/ES/PT) |
 | [**speaking-fluency-timer**](https://github.com/codeaustral-oss/speaking-fluency-timer) | Live Web App + JS Engine | [Open Practice Booth](https://codeaustral-oss.github.io/speaking-fluency-timer/) — IELTS/TOEFL/DELE/STAR timer with live browser transcription, WPM pacing & filler detector |
 | [**prompt-cost-estimator**](https://github.com/codeaustral-oss/prompt-cost-estimator) | Live Web App + JS Engine | [Open Estimator](https://codeaustral-oss.github.io/prompt-cost-estimator/) — Offline LLM token counter, context-window bar & 10-model cached API cost calculator (EN/PT/ES) |
+| [**brand-color-contrast-kit**](https://github.com/codeaustral-oss/brand-color-contrast-kit) | Live Web App + JS Engine | [Open Kit](https://codeaustral-oss.github.io/brand-color-contrast-kit/) — WCAG 2.2 AA/AAA + APCA Lc contrast lab, 11-step brand shade scale & CSS/Tailwind tokens (EN/ES) |
+| [**ai-video-prompt-director**](https://github.com/codeaustral-oss/ai-video-prompt-director) | Live Web App + JS Engine | [Open Director](https://codeaustral-oss.github.io/ai-video-prompt-director/) — Structured camera/lens/lighting storyboard compiler for Veo 3, Sora 2, Kling 2.0, Runway Gen-4 & Wan |
+| [**missed-call-roi-calc**](https://github.com/codeaustral-oss/missed-call-roi-calc) | Live Web App + JS Engine | [Open Calculator](https://codeaustral-oss.github.io/missed-call-roi-calc/) — Home-service & SMB missed-call revenue leakage & AI receptionist payback calculator |
+| [**local-service-unit-economics**](https://github.com/codeaustral-oss/local-service-unit-economics) | Live Web App + JS Engine | [Open Ledger](https://codeaustral-oss.github.io/local-service-unit-economics/) — Single-truck route density, gross margin, EBITDA & capex payback calculator |
+| [**brazil-crop-margin-calc**](https://github.com/codeaustral-oss/brazil-crop-margin-calc) | Live Web App + JS Engine | [Open Calculator](https://codeaustral-oss.github.io/brazil-crop-margin-calc/) — Brazilian crop profitability & breakeven `sacas/ha` calculator in `R$/ha` (PT-BR/EN) |
+| [**argentina-dev-rate-calc**](https://github.com/codeaustral-oss/argentina-dev-rate-calc) | Live Web App + JS Engine | [Open Calculator](https://codeaustral-oss.github.io/argentina-dev-rate-calc/) — 2026 Argentina nearshore dev & AI pod cost vs US onshore loaded salary calculator |
 
 ## Official MCP Registry Servers (`registry.modelcontextprotocol.io`)
 
@@ -32,6 +38,15 @@ We publish practical developer utilities, visual Three.js labs, and maintainer-f
 - `com.eateasier/studio` → [`https://eateasier.com/mcp`](https://eateasier.com/mcp/docs)
 - `ai.roomrenovation/studio` → [`https://roomrenovation.ai/mcp`](https://roomrenovation.ai/mcp/docs)
 - `com.logoahora/studio` → [`https://logoahora.com/mcp`](https://logoahora.com/mcp/docs)
+- `com.aulasdeia/academy` → [`https://aulasdeia.com/mcp`](https://aulasdeia.com/mcp/docs)
+- `com.cursalo/academy` → [`https://cursalo.com/mcp`](https://cursalo.com/mcp/docs)
+- `com.talkmaestro/tutor` → [`https://talkmaestro.com/mcp`](https://talkmaestro.com/mcp/docs)
+- `com.callturbo/receptionist` → [`https://callturbo.com/mcp`](https://callturbo.com/mcp/docs)
+- `com.kublaro/studio` → [`https://kublaro.com/mcp`](https://kublaro.com/mcp/docs)
+- `com.takeaicourse/academy` → [`https://takeaicourse.com/mcp`](https://takeaicourse.com/mcp/docs)
+- `com.iaespacio/studio` → [`https://iaespacio.com/mcp`](https://iaespacio.com/mcp/docs)
+- `uk.remodelers/studio` → [`https://remodelers.uk/mcp`](https://remodelers.uk/mcp/docs)
+- `com.remodellingcentre/studio` → [`https://remodellingcentre.com/mcp`](https://remodellingcentre.com/mcp/docs)
 
 ## How We Work
 
@@ -57,6 +72,8 @@ We publish practical developer utilities, visual Three.js labs, and maintainer-f
 - [restaurant-menu-benchmarks](https://github.com/codeaustral-oss/restaurant-menu-benchmarks): Food-cost percentage benchmarks by category and US 9 / EU 14 allergen checklists ([MenuCrafters](https://menucrafters.com/)).
 - [brazil-agro-ibge-rankings](https://github.com/codeaustral-oss/brazil-agro-ibge-rankings): IBGE PAM Brazilian state agricultural production rankings index ([AgroFounder](https://agrofounder.com/)).
 - [argentina-tech-directory-data](https://github.com/codeaustral-oss/argentina-tech-directory-data): 2026 Argentina software ecosystem, tech hubs, procurement criteria, and RG 2408 reference ([Develop Argentina](https://developargentina.com/)).
+- [latam-electrical-standards-data](https://github.com/codeaustral-oss/latam-electrical-standards-data): Low-voltage electrical codes across LATAM (ABNT NBR 5410, AEA 90364, NOM-001-SEDE, RETIE, RIC, CNE) & copper conductor ampacity tables ([Cursalo](https://cursalo.com/)).
+- [home-renovation-cost-benchmarks](https://github.com/codeaustral-oss/home-renovation-cost-benchmarks): 2026 room-by-room residential renovation budget ranges across US, UK, and LATAM ([RoomRenovation.ai](https://roomrenovation.ai/) · [Remodelers.uk](https://remodelers.uk/) · [IAespacio](https://iaespacio.com/)).
 
 ## Flagship Products & Apps (CodeAustral LLC)
 
