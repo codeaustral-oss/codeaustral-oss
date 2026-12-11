@@ -19,6 +19,10 @@ We publish practical developer utilities, visual Three.js labs, and maintainer-f
 | [**menu-engineering-calc**](https://github.com/codeaustral-oss/menu-engineering-calc) | Live Web App + JS Engine | [Open Matrix](https://codeaustral-oss.github.io/menu-engineering-calc/) — Kasavana & Smith Stars/Plowhorses/Puzzles/Dogs + delivery commission simulator |
 | [**delivery-photo-validator**](https://github.com/codeaustral-oss/delivery-photo-validator) | Live Web App + JS Engine | [Open Validator](https://codeaustral-oss.github.io/delivery-photo-validator/) — Client-side DoorDash, Uber Eats, Grubhub, Rappi & iFood photo checker |
 | [**bento-macro-planner**](https://github.com/codeaustral-oss/bento-macro-planner) | Live Web App + JS Engine | [Open Planner](https://codeaustral-oss.github.io/bento-macro-planner/) — 100-recipe 5-day bento meal-prep & combined grocery list planner |
+| [**room-material-calc**](https://github.com/codeaustral-oss/room-material-calc) | Live Web App + JS Engine | [Open Calculator](https://codeaustral-oss.github.io/room-material-calc/) — Paint, tile/flooring boxes (straight/diagonal/herringbone waste), trim molding & CSV BOM |
+| [**electrical-load-calc**](https://github.com/codeaustral-oss/electrical-load-calc) | Live Web App + JS Engine | [Open Calculator](https://codeaustral-oss.github.io/electrical-load-calc/) — IEC 60364 / ABNT NBR 5410 (`mm²`) & NEC (`AWG`) wire gauge, voltage drop & breaker sizing (EN/ES/PT) |
+| [**speaking-fluency-timer**](https://github.com/codeaustral-oss/speaking-fluency-timer) | Live Web App + JS Engine | [Open Practice Booth](https://codeaustral-oss.github.io/speaking-fluency-timer/) — IELTS/TOEFL/DELE/STAR timer with live browser transcription, WPM pacing & filler detector |
+| [**prompt-cost-estimator**](https://github.com/codeaustral-oss/prompt-cost-estimator) | Live Web App + JS Engine | [Open Estimator](https://codeaustral-oss.github.io/prompt-cost-estimator/) — Offline LLM token counter, context-window bar & 10-model cached API cost calculator (EN/PT/ES) |
 
 ## Official MCP Registry Servers (`registry.modelcontextprotocol.io`)
 
