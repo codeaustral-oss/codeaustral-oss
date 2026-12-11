@@ -10,6 +10,25 @@ Small, well-tested open-source tools and fixes from CodeAustral LLC.
 
 We publish practical developer utilities, visual Three.js labs, and maintainer-friendly contribution resources. Most of our work is in TypeScript, React, Node.js, Python, Go, docs, and test infrastructure.
 
+## Free Open-Source Tools & Live Web Apps (MIT)
+
+| Tool / App | Type | Live Demo / Repo |
+|---|---|---|
+| [**ai-crawler-check**](https://github.com/codeaustral-oss/ai-crawler-check) | Zero-dep Node CLI + GitHub Action | Audit any site for ChatGPT, Claude, Perplexity crawlers, `llms.txt` & `sameAs` GEO readiness |
+| [**restaurant-floorplan-calc**](https://github.com/codeaustral-oss/restaurant-floorplan-calc) | Live Web App + JS Engine | [Open Calculator](https://codeaustral-oss.github.io/restaurant-floorplan-calc/) — IBC/IPC/ADA seating, restroom fixtures & kitchen split |
+| [**menu-engineering-calc**](https://github.com/codeaustral-oss/menu-engineering-calc) | Live Web App + JS Engine | [Open Matrix](https://codeaustral-oss.github.io/menu-engineering-calc/) — Kasavana & Smith Stars/Plowhorses/Puzzles/Dogs + delivery commission simulator |
+| [**delivery-photo-validator**](https://github.com/codeaustral-oss/delivery-photo-validator) | Live Web App + JS Engine | [Open Validator](https://codeaustral-oss.github.io/delivery-photo-validator/) — Client-side DoorDash, Uber Eats, Grubhub, Rappi & iFood photo checker |
+| [**bento-macro-planner**](https://github.com/codeaustral-oss/bento-macro-planner) | Live Web App + JS Engine | [Open Planner](https://codeaustral-oss.github.io/bento-macro-planner/) — 100-recipe 5-day bento meal-prep & combined grocery list planner |
+
+## Official MCP Registry Servers (`registry.modelcontextprotocol.io`)
+
+- `ai.foodphoto/studio` → [`https://foodphoto.ai/mcp`](https://foodphoto.ai/mcp/docs)
+- `com.wobistro/studio` → [`https://wobistro.com/mcp`](https://wobistro.com/mcp/docs)
+- `com.menucrafters/studio` → [`https://menucrafters.com/mcp`](https://menucrafters.com/mcp/docs)
+- `com.eateasier/studio` → [`https://eateasier.com/mcp`](https://eateasier.com/mcp/docs)
+- `ai.roomrenovation/studio` → [`https://roomrenovation.ai/mcp`](https://roomrenovation.ai/mcp/docs)
+- `com.logoahora/studio` → [`https://logoahora.com/mcp`](https://logoahora.com/mcp/docs)
+
 ## How We Work
 
 - We read the issue, contribution guide, and existing PRs before touching code.
