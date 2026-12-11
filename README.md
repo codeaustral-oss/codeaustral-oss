@@ -26,6 +26,39 @@ We publish practical developer utilities, visual Three.js labs, and maintainer-f
 - Test coverage for known regressions
 - Build, CI, and integration fixes
 
+## Open Datasets & Benchmarks
+
+- [delivery-app-photo-specs](https://github.com/codeaustral-oss/delivery-app-photo-specs): 2027 photo dimension, aspect-ratio, and AI policy matrix across 24 global delivery apps ([FoodPhoto.ai](https://foodphoto.ai/)).
+- [restaurant-code-standards](https://github.com/codeaustral-oss/restaurant-code-standards): US restaurant seating capacity (IBC Table 1004.5), restroom fixture ratios (IPC Table 403.1), and ADA 2010 clearances ([Wobistro](https://wobistro.com/)).
+- [bento-macros-100](https://github.com/codeaustral-oss/bento-macros-100): Structured nutrition and macro dataset for 100 3-compartment bento lunch box recipes ([EatEasier](https://eateasier.com/)).
+- [restaurant-menu-benchmarks](https://github.com/codeaustral-oss/restaurant-menu-benchmarks): Food-cost percentage benchmarks by category and US 9 / EU 14 allergen checklists ([MenuCrafters](https://menucrafters.com/)).
+- [brazil-agro-ibge-rankings](https://github.com/codeaustral-oss/brazil-agro-ibge-rankings): IBGE PAM Brazilian state agricultural production rankings index ([AgroFounder](https://agrofounder.com/)).
+- [argentina-tech-directory-data](https://github.com/codeaustral-oss/argentina-tech-directory-data): 2026 Argentina software ecosystem, tech hubs, procurement criteria, and RG 2408 reference ([Develop Argentina](https://developargentina.com/)).
+
+## Flagship Products & Apps (CodeAustral LLC)
+
+| Product | Category | Web | iOS App Store |
+|---|---|---|---|
+| **CodeAustral** | Software Studio | [codeaustral.com](https://codeaustral.com/) | — |
+| **FoodPhoto** | AI Hospitality Photography | [foodphoto.ai](https://foodphoto.ai/) | [App Store](https://apps.apple.com/app/id6757116173) |
+| **Aulas de IA** | Practical AI Education (PT/ES) | [aulasdeia.com](https://aulasdeia.com/) | [App Store](https://apps.apple.com/app/id6820250725) |
+| **Wobistro** | 3D Restaurant Floor Plan Designer | [wobistro.com](https://wobistro.com/) | [App Store](https://apps.apple.com/app/id6838274895) |
+| **RoomRenovation AI** | AI Interior & Exterior Renovation | [roomrenovation.ai](https://roomrenovation.ai/) | [App Store](https://apps.apple.com/app/id6768848455) |
+| **MenuCrafters** | AI Restaurant Menu Maker | [menucrafters.com](https://menucrafters.com/) | [App Store](https://apps.apple.com/app/id6839788709) |
+| **EatEasier** | 3-Compartment Bento Meal Planner | [eateasier.com](https://eateasier.com/) | [App Store](https://apps.apple.com/app/id6770307414) |
+| **LogoAhora** | Spanish AI Brand & Logo Studio | [logoahora.com](https://logoahora.com/) | — |
+| **TalkMaestro** | AI Speaking & Pitch Coach | [talkmaestro.com](https://talkmaestro.com/) | [App Store](https://apps.apple.com/app/id6769179963) |
+| **Cursalo** | Online Courses in Spanish | [cursalo.com](https://cursalo.com/) | [App Store](https://apps.apple.com/app/id6773146226) |
+| **Develop Argentina** | Argentina Software Directory | [developargentina.com](https://developargentina.com/) | — |
+| **CallTurbo** | AI Inbound Call Routing | [callturbo.com](https://callturbo.com/) | — |
+| **Kublaro** | AI Creative Studio | [kublaro.com](https://kublaro.com/) | [App Store](https://apps.apple.com/app/id6833954177) |
+| **RockClash** | Rhythm Music Game | [rockclash.com](https://rockclash.com/) | [App Store](https://apps.apple.com/app/id6776700940) |
+| **ArtMuseum Brasil** | 3D Virtual Museum | [artmuseumbrasil.com](https://artmuseumbrasil.com/) | [App Store](https://apps.apple.com/app/id6769566273) |
+| **AgroFounder** | Brazilian Agribusiness Data | [agrofounder.com](https://agrofounder.com/) | — |
+| **UglyProfitable** | Local Service Business Research | [uglyprofitable.com](https://uglyprofitable.com/) | — |
+| **Restaurantes Floripa** | Florianópolis Restaurant Guide | [restaurantesfloripa.com](https://restaurantesfloripa.com/) | — |
+| **Restaurant Argentina** | Argentina Gastronomy Guide | [restaurantargentina.com](https://restaurantargentina.com/) | — |
+
 ## Featured Work
 
 - [aurora-particle-studio](https://github.com/codeaustral-oss/aurora-particle-studio): Three.js particle system editor with JSON presets and PNG export.
