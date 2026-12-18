@@ -14,6 +14,7 @@ We publish practical developer utilities, visual Three.js labs, and maintainer-f
 
 | Tool / App | Type | Live Demo / Repo |
 |---|---|---|
+| [**aulasdeia-skills**](https://github.com/codeaustral-oss/aulasdeia-skills) | 20 Agent Skills + 9 Python CLIs (MIT) | [Aulas de IA Skills](https://aulasdeia.com/skills) ([ES](https://aulasdeia.com/es/skills)) — Multi-agent playbooks for UI craft, Three.js, Blender, code video, FFmpeg, SEO/GEO, growth & context diet |
 | [**ai-crawler-check**](https://github.com/codeaustral-oss/ai-crawler-check) | Zero-dep Node CLI + GitHub Action | Audit any site for ChatGPT, Claude, Perplexity crawlers, `llms.txt` & `sameAs` GEO readiness |
 | [**restaurant-floorplan-calc**](https://github.com/codeaustral-oss/restaurant-floorplan-calc) | Live Web App + JS Engine | [Open Calculator](https://codeaustral-oss.github.io/restaurant-floorplan-calc/) — IBC/IPC/ADA seating, restroom fixtures & kitchen split |
 | [**menu-engineering-calc**](https://github.com/codeaustral-oss/menu-engineering-calc) | Live Web App + JS Engine | [Open Matrix](https://codeaustral-oss.github.io/menu-engineering-calc/) — Kasavana & Smith Stars/Plowhorses/Puzzles/Dogs + delivery commission simulator |
