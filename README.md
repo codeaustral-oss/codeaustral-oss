@@ -75,6 +75,7 @@ We publish practical developer utilities, visual Three.js labs, and maintainer-f
 - [argentina-tech-directory-data](https://github.com/codeaustral-oss/argentina-tech-directory-data): 2026 Argentina software ecosystem, tech hubs, procurement criteria, and RG 2408 reference ([Develop Argentina](https://developargentina.com/)).
 - [latam-electrical-standards-data](https://github.com/codeaustral-oss/latam-electrical-standards-data): Low-voltage electrical codes across LATAM (ABNT NBR 5410, AEA 90364, NOM-001-SEDE, RETIE, RIC, CNE) & copper conductor ampacity tables ([Cursalo](https://cursalo.com/)).
 - [home-renovation-cost-benchmarks](https://github.com/codeaustral-oss/home-renovation-cost-benchmarks): 2026 room-by-room residential renovation budget ranges across US, UK, and LATAM ([RoomRenovation.ai](https://roomrenovation.ai/) · [Remodelers.uk](https://remodelers.uk/) · [IAespacio](https://iaespacio.com/)).
+- [argentina-urban-solar-data](https://github.com/codeaustral-oss/argentina-urban-solar-data): Open MIT solar altitude & shadow multipliers (58 cities across all 24 Argentine jurisdictions), CABA Ley 6.776 CUR reference units, m² homologados & CAMARCO CAC formulas ([Argentina 3D](https://www.argentina3d.com/)).
 
 ## Flagship Products & Apps (CodeAustral LLC)
 
@@ -99,6 +100,7 @@ We publish practical developer utilities, visual Three.js labs, and maintainer-f
 | **UglyProfitable** | Local Service Business Research | [uglyprofitable.com](https://uglyprofitable.com/) | — |
 | **Restaurantes Floripa** | Florianópolis Restaurant Guide | [restaurantesfloripa.com](https://restaurantesfloripa.com/) | — |
 | **Restaurant Argentina** | Argentina Gastronomy Guide | [restaurantargentina.com](https://restaurantargentina.com/) | — |
+| **Argentina 3D** | 3D Architectural Models & Urban Tools (AR) | [argentina3d.com](https://www.argentina3d.com/) | — |
 
 ## Featured Work
 
